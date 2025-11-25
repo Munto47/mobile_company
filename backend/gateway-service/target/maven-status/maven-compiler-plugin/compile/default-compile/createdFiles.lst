@@ -1,0 +1,3 @@
+com/mobilecompany/gateway/config/GatewaySecurityConfig.class
+com/mobilecompany/gateway/filter/JwtAuthenticationFilter.class
+com/mobilecompany/gateway/GatewayServiceApplication.class

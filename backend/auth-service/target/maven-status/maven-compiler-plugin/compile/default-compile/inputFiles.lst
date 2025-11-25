@@ -1,0 +1,13 @@
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/dto/AuthTokenResponse.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/dto/LoginRequest.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/dto/RegisterRequest.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/entity/UserEntity.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/config/AdminInitializer.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/dto/UpdateUserRoleRequest.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/model/dto/UserProfileResponse.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/service/AuthService.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/config/AuthServiceConfig.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/controller/AuthController.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/AuthServiceApplication.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/repository/UserMapper.java
+/workspace/backend/auth-service/src/main/java/com/mobilecompany/auth/service/impl/AuthServiceImpl.java

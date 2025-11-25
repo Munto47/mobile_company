@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="auth-service" />
+        <module name="complaint-service" />
+        <module name="inventory-service" />
+        <module name="customer-service" />
+        <module name="gateway-service" />
+        <module name="service-request-service" />
+        <module name="common-lib" />
+        <module name="notification-service" />
+        <module name="billing-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

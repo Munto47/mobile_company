@@ -1,0 +1,10 @@
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/CustomerServiceApplication.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/model/entity/CustomerEntity.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/model/entity/AccountEntity.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/repository/AccountMapper.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/service/CustomerService.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/service/impl/CustomerServiceImpl.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/model/dto/AccountResponse.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/controller/CustomerController.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/model/dto/AccountRequest.java
+/workspace/customer-service/src/main/java/com/mobilecompany/customer/repository/CustomerMapper.java

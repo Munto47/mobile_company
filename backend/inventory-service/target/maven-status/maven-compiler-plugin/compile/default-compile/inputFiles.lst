@@ -1,0 +1,8 @@
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/controller/InventoryController.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/repository/InventoryItemMapper.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/InventoryServiceApplication.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/service/impl/InventoryServiceImpl.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/model/dto/InventoryItemResponse.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/model/dto/InventoryItemRequest.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/model/entity/InventoryItemEntity.java
+/workspace/inventory-service/src/main/java/com/mobilecompany/inventory/service/InventoryService.java

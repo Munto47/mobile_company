@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Nov 25 05:45:48 UTC 2025
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1764048213475
+https\://maven.aliyun.com/repository/public/.lastUpdated=1764049548641
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact io.netty\:netty-transport-classes-epoll\:jar\:4.1.101.Final from/to central (https\://repo.maven.apache.org/maven2)\: repo.maven.apache.org

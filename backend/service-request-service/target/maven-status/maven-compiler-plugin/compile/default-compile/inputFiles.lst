@@ -1,0 +1,9 @@
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/model/dto/RepairRequest.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/model/dto/RepairTicketResponse.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/controller/ServiceRequestController.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/service/impl/ServiceRequestServiceImpl.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/model/dto/RepairTicketUpdateRequest.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/repository/RepairTicketMapper.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/service/ServiceRequestService.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/model/entity/RepairTicketEntity.java
+/workspace/backend/service-request-service/src/main/java/com/mobilecompany/servicerequest/ServiceRequestServiceApplication.java

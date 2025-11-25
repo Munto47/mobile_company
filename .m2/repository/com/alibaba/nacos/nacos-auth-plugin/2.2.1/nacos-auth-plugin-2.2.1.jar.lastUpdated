@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Nov 25 05:45:49 UTC 2025
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1764048213723
+https\://maven.aliyun.com/repository/public/.lastUpdated=1764049549064
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact com.alibaba.nacos\:nacos-auth-plugin\:jar\:2.2.1 from/to central (https\://repo.maven.apache.org/maven2)\: repo.maven.apache.org

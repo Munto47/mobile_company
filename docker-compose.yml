@@ -1,0 +1,169 @@
+services:
+  mysql:
+    image: mysql:8.0.33
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: mobile_company
+      TZ: Asia/Shanghai
+    ports:
+      - "33306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7.2-alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  nacos:
+    image: nacos/nacos-server:v2.3.2
+    restart: unless-stopped
+    environment:
+      MODE: standalone
+      JVM_XMS: 256m
+      JVM_XMX: 512m
+      JVM_XMN: 128m
+    ports:
+      - "8848:8848"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8848/nacos/v1/console/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  gateway-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: gateway-service
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/mobile_company?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+      SPRING_DATA_REDIS_HOST: redis
+      SPRING_DATA_REDIS_PORT: 6379
+      NACOS_SERVER: nacos:8848
+      APP_JWT_SECRET: mobile-company-secret
+    ports:
+      - "8080:8080"
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  auth-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: auth-service
+    environment: &service-env
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/mobile_company?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+      SPRING_DATA_REDIS_HOST: redis
+      SPRING_DATA_REDIS_PORT: 6379
+      NACOS_SERVER: nacos:8848
+      APP_JWT_SECRET: mobile-company-secret
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  customer-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: customer-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  billing-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: billing-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  service-request-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: service-request-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  complaint-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: complaint-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  inventory-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: inventory-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  notification-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-service
+      args:
+        MODULE: notification-service
+    environment: *service-env
+    depends_on:
+      - mysql
+      - redis
+      - nacos
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - gateway-service
+
+volumes:
+  mysql-data:

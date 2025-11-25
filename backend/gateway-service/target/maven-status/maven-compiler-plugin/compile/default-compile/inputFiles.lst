@@ -1,0 +1,3 @@
+/workspace/gateway-service/src/main/java/com/mobilecompany/gateway/config/GatewaySecurityConfig.java
+/workspace/gateway-service/src/main/java/com/mobilecompany/gateway/GatewayServiceApplication.java
+/workspace/gateway-service/src/main/java/com/mobilecompany/gateway/filter/JwtAuthenticationFilter.java

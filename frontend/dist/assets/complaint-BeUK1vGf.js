@@ -1,0 +1,1 @@
+import{l as n}from"./index-Jbu23kTJ.js";const r={submit(t){return n.post("/complaints",t).then(a=>a.data)},detail(t){return n.get(`/complaints/${t}`).then(a=>a.data)},list(t){return n.get("/complaints",{params:t}).then(a=>a.data)},update(t,a){return n.patch(`/complaints/${t}`,a).then(e=>e.data)}};export{r as c};

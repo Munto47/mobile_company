@@ -1,0 +1,8 @@
+com/mobilecompany/inventory/InventoryServiceApplication.class
+com/mobilecompany/inventory/model/dto/InventoryItemResponse.class
+com/mobilecompany/inventory/controller/InventoryController.class
+com/mobilecompany/inventory/service/impl/InventoryServiceImpl.class
+com/mobilecompany/inventory/model/dto/InventoryItemRequest.class
+com/mobilecompany/inventory/model/entity/InventoryItemEntity.class
+com/mobilecompany/inventory/repository/InventoryItemMapper.class
+com/mobilecompany/inventory/service/InventoryService.class

@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Nov 25 05:45:49 UTC 2025
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1764048213889
+https\://maven.aliyun.com/repository/public/.lastUpdated=1764049549327
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact com.alibaba.spring\:spring-context-support\:jar\:1.0.11 from/to central (https\://repo.maven.apache.org/maven2)\: repo.maven.apache.org

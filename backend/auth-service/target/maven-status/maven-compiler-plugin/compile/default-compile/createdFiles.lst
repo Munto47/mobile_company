@@ -1,0 +1,13 @@
+com/mobilecompany/auth/AuthServiceApplication.class
+com/mobilecompany/auth/controller/AuthController.class
+com/mobilecompany/auth/model/dto/LoginRequest.class
+com/mobilecompany/auth/service/impl/AuthServiceImpl.class
+com/mobilecompany/auth/config/AuthServiceConfig.class
+com/mobilecompany/auth/model/dto/AuthTokenResponse.class
+com/mobilecompany/auth/repository/UserMapper.class
+com/mobilecompany/auth/model/dto/RegisterRequest.class
+com/mobilecompany/auth/model/entity/UserEntity.class
+com/mobilecompany/auth/config/AdminInitializer.class
+com/mobilecompany/auth/model/dto/UpdateUserRoleRequest.class
+com/mobilecompany/auth/model/dto/UserProfileResponse.class
+com/mobilecompany/auth/service/AuthService.class

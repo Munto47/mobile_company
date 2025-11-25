@@ -1,0 +1,9 @@
+com/mobilecompany/servicerequest/repository/RepairTicketMapper.class
+com/mobilecompany/servicerequest/model/dto/RepairTicketUpdateRequest.class
+com/mobilecompany/servicerequest/model/entity/RepairTicketEntity.class
+com/mobilecompany/servicerequest/service/ServiceRequestService.class
+com/mobilecompany/servicerequest/model/dto/RepairTicketResponse.class
+com/mobilecompany/servicerequest/controller/ServiceRequestController.class
+com/mobilecompany/servicerequest/service/impl/ServiceRequestServiceImpl.class
+com/mobilecompany/servicerequest/ServiceRequestServiceApplication.class
+com/mobilecompany/servicerequest/model/dto/RepairRequest.class
